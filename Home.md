@@ -32,6 +32,11 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 **Idiomas:**
 * Ingles (B1)
 * Español (Nativo)
+
+**Contacto**
+
+[Linkedin](www.linkedin.com/in/daniel-borja-fernández-810b77163)
+
 ***
 ## Equipo
 | | |
@@ -43,9 +48,6 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 
 ***
 ## Enlaces
-[Linkedin](www.linkedin.com/in/daniel-borja-fernández-810b77163)
-
-[GitHub](https://github.com/dborja2021)
 
 [wiki del curso LTAW](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
 
