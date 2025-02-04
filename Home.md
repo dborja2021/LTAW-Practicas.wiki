@@ -1,9 +1,12 @@
-# P0-2
+# Página principal
 
-Creación de la wiki asociada al repositorio LTAW-Practicas
+Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 
 ## Contenido
-
+* [Breve CV](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
+* [Equipo](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
+* [Enlaces](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
+* [Licencia](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
 
 ***
 
@@ -33,6 +36,11 @@ Creación de la wiki asociada al repositorio LTAW-Practicas
 
 ***
 ## Enlaces
+[Linkedin](www.linkedin.com/in/daniel-borja-fernández-810b77163)
+
+[GitHub](https://github.com/dborja2021)
+
+[wiki del curso LTAW](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
 
 ***
 ## Licencia
