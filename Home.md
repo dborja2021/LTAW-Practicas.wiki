@@ -5,9 +5,9 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 
 ## Contenido
 * [Breve CV](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
-* [Equipo](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
-* [Enlaces](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
-* [Licencia](https://github.com/dborja2021/LTAW-Practicas/wiki#breve-cv)
+* [Equipo](https://github.com/dborja2021/LTAW-Practicas/wiki#equipo)
+* [Enlaces](https://github.com/dborja2021/LTAW-Practicas/wiki#enlaces)
+* [Licencia](https://github.com/dborja2021/LTAW-Practicas/wiki#licencia)
 
 ***
 
