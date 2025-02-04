@@ -1,4 +1,4 @@
-[Home](https://github.com/dborja2021/LTAW-Practicas)
+[LTAW-Prácticas](https://github.com/dborja2021/LTAW-Practicas)
 
 ## Documentación
 
