@@ -33,6 +33,12 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 * Español (Nativo)
 ***
 ## Equipo
+| | |
+|---------------|---------------|
+| Procesador  | _Intel Core i5-14400F 2.5GHz_ |
+| Tarjeta gráfica  | _MSI GeForce RTX 3050_  |
+| Placa base |_Gigabyte B760M DS3H DDR4_|
+| S.O | Ubuntu 22.04 |
 
 ***
 ## Enlaces
@@ -44,3 +50,4 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 
 ***
 ## Licencia
+![license](https://github.com/dborja2021/LTAW-Practicas/blob/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
