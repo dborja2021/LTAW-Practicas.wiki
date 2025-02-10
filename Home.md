@@ -1,5 +1,6 @@
-![logo urjc](https://github.com/dborja2021/LTAW-Practicas/blob/main/P0/wiki/Adobe%20Express%20-%20file.png)
 # Página principal
+
+![Portada Wiki](https://github.com/dborja2021/LTAW-Practicas/blob/main/P0/wiki/portadaWiki.png)
 
 Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 
