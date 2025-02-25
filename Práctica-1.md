@@ -84,3 +84,8 @@ El archivo ```tienda.js``` es un servidor HTTP creado en Node.js que gestiona so
 - **Error "Address already in use"**: El puerto ```8001```ya está ocupado. Intente cambiarlo en ```tienda,js```.
 - **Error 404 en la tienda**: Asegúrese de que ``ìndex.html```y los archivos están en la carpeta ```public```.
 - **Servdor no responde**: Verifique que ```Node.js``` esté instalado y el archivo ```tienda.js```en la ubicación correcta.
+
+## Mejoras
+
+- Se ha añadido favicon.ico
+- Al colocar el cursor sobre la imagen de un producto en la página principal esta se aumenta ligeramente, dando un aspecto más dinámico.
