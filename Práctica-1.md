@@ -2,18 +2,16 @@
 
 ![Imagen tienda](https://github.com/dborja2021/LTAW-Practicas/blob/main/P1/wiki/Captura%20desde%202025-02-25%2014-14-58.png)
 
-## Indice
-- Documentación Técnica
-    - Descripción General
-    - Tecnologías Utilizadas
-    - Estructura del Servidor
-        -Configuración inicial
-        - Manejo de solicitudes
-        - Gestor de Errores
-- Manual de Usuario
-    - Requisitos
-    - Pasos para Usar el Servidor
-    - Solución de Problemas
+## Índice
+
+- [Documentación Técnica](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#documentaci%C3%B3n-t%C3%A9cnica)
+    - [Descripción General](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#descripci%C3%B3n-general)
+    - [Tecnologias Utilizadas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#tecnolog%C3%ADas-utilizadas)
+    - [Estructura del Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#estructura-del-servidor)
+- [Manual de Usuario](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
+    - [Requisitos](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#requisitos)
+    - [Pasos para Usar el Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#pasos-para-usar-el-servidor)
+    - [Solución de Problemas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#soluci%C3%B3n-de-problemas)
 
 ## Documentación Técnica
 
@@ -46,6 +44,20 @@ El archivo ```tienda.js``` es un servidor HTTP creado en Node.js que gestiona so
 - Captura de errores de lectura de archivos.
 - Responde con código ```404``` si el archivo no se encuentra.
 
+**4. Estructura de Carpetas**
+```
+/proyecto-tienda
+├── tienda.js
+├── public
+│   ├── index.html
+│   ├── styles.css
+│   ├── images
+│   │   ├── producto1.png
+│   │   ├── producto2.png
+│   │   ├── producto3.png
+│   ├── 404.html
+
+```
 ## Manual de Usuario
 
 ### Requisitos
