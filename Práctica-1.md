@@ -13,7 +13,7 @@
     - [Requisitos](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#requisitos)
     - [Pasos para Usar el Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#pasos-para-usar-el-servidor)
     - [Solución de Problemas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#soluci%C3%B3n-de-problemas)
-
+- [Mejoras](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#mejoras)
 ## Documentación Técnica
 
 ### Descripción General
