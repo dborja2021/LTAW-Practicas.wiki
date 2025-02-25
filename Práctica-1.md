@@ -26,7 +26,12 @@ El archivo ```tienda.js``` es un servidor HTTP creado en Node.js que gestiona so
 ├── tienda.js
 ├── public
 │   ├── index.html
+|   ├── producto1.html
+|   ├── producto2.html
+|   ├── producto3.html
+|   ├── 404.html
 │   ├── styles.css
+|   ├── favicon.ico
 │   ├── images
 │   │   ├── producto1.png
 │   │   ├── producto2.png
