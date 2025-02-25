@@ -6,7 +6,7 @@
 
 - [Documentación Técnica](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#documentaci%C3%B3n-t%C3%A9cnica)
     - [Descripción General](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#descripci%C3%B3n-general)
-    - 
+    - [Estructura de Carpeta](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#descripci%C3%B3n-general)
     - [Tecnologias Utilizadas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#tecnolog%C3%ADas-utilizadas)
     - [Estructura del Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#estructura-del-servidor)
 - [Manual de Usuario](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
@@ -22,7 +22,7 @@ El archivo ```tienda.js``` es un servidor HTTP creado en Node.js que gestiona so
 
 ### Estructura de Carpetas
 ```
-/proyecto-tienda
+/P1
 ├── tienda.js
 ├── public
 │   ├── index.html
