@@ -4,16 +4,15 @@
 
 ## Índice
 
-- [Documentación Técnica]()
-    - [Descripción General]()
-    - [Estructura de Carpeta]()
-    - [Tecnologias Utilizadas]()
-    - [Estructura del Servidor]()
+- [Documentación Técnica](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#documentaci%C3%B3n-t%C3%A9cnica)
+    - [Descripción General](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#descripci%C3%B3n-general)
+    - [Estructura de Carpeta](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#estructura-de-carpetas)
+    - [Tecnologias Utilizadas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#tecnolog%C3%ADas-utilizadas)
+    - [Estructura del Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#estructura-del-servidor)
 - [Manual de Usuario]()
-    - [Requisitos]()
-    - [Pasos para Usar el Servidor]()
-    - [Solución de Problemas]()
-- [Mejoras]()
+    - [Requisitos](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#requisitos)
+    - [Pasos para Usar el Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#pasos-para-usar-el-servidor)
+- [Mejoras](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#mejoras)
 
 ## Documentación Técnica
 
@@ -81,6 +80,7 @@ El archivo tienda.js es un servidor HTTP avanzado creado en Node.js que gestiona
 - Errores 500 para fallos internos (lectura/escritura de archivos).
 - Validación de datos endpoint POST.
  
+## Manual de Usuario
 
 ### Requisitos
 - Tener instalado **Node.js**.
