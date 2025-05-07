@@ -3,16 +3,18 @@
 
 ## Índice
 
-- [Documentación Técnica]()
-    - [Descripción General]()
-    - [Estructura de Carpeta]()
-    - [Tecnologias Utilizadas]()
-    - [Estructura del Servidor]()
-- [Manual de Usuario]()
-    - [Requisitos]()
-    - [Pasos para Usar el Servidor]()
-    - [Solución de Problemas]()
-- [Mejoras]()
+- [Documentación Técnica](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
+    - [Descripción General](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#descripci%C3%B3n-general)
+    - [Estructura de Carpeta](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#estructura-de-carpetas)
+    - [Tecnologias Utilizadas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#tecnolog%C3%ADas-utilizadas)
+    - [Estructura del Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#estructura-del-servidor)
+- [Manual de Usuario](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#manual-de-usuario)
+    - [Requisitos](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#requisitos)
+    - [Pasos para Usar el Servidor](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#pasos-para-usar-el-servidor)
+    - [Comandos](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#comandos-disponibles) 
+    -[Solución de Problemas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#soluci%C3%B3n-de-problemas)
+- [Mejoras](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#mejoras)
+
 ## Documentación Técnica
 
 ### Descripción General
