@@ -126,4 +126,5 @@ Comando	Descripción	Ejemplo
 - Mejoras de interfaz:
     - Estilos diferenciados para mensajes propios y ajenos
     - Indicadores visuales para mensajes del sistema
+    - Indicador usuario escribiendo
     - Diseño responsive que funciona en móviles
