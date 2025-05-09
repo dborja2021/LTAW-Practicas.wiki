@@ -14,7 +14,7 @@
     - [Instalación y Ejecución](#instalación-y-ejecución)
     - [Funcionalidades del Panel](#funcionalidades-del-panel)
     - [Solución de Problemas](#solución-de-problemas)
-- [Mejoras Futuras](#mejoras-futuras)
+- [Mejoras ](#mejoras)
 
 ## Documentación Técnica
 
