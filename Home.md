@@ -26,7 +26,7 @@ Esta es la página principal de la wiki asociada al repositorio LTAW-Practicas
 * Técnico de sonido y luces en directo. 2016 Junio-Agosto: Montaje y desmontaje de equipo de iluminación y sonido, técnico de sonido y luces de espectáculos en directo
 
 **Habilidades:**
-* Programación: Python, HTML
+* Programación: Python, HTML, JavaScript
 * Adaptación a diferentes puestos
 * Facilidad para el trabajo en equipo
 
