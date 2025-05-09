@@ -4,12 +4,12 @@
 
 ## Índice
 
-- [Documentación Técnica]()
-    - [Descripción General]()
-    - [Estructura de Carpetas]()
-    - [Tecnologías Utilizadas]()
-    - [Arquitectura del Sistema]()
-- [Manual de Usuario]()
+- [Documentación Técnica](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
+    - [Descripción General](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#descripci%C3%B3n-general)
+    - [Estructura de Carpetas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#estructura-de-carpetas)
+    - [Tecnologías Utilizadas](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#tecnolog%C3%ADas-utilizadas)
+    - [Arquitectura del Sistema](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#arquitectura-del-sistema)
+- [Manual de Usuario](https://github.com/dborja2021/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#manual-de-usuario)
     - [Requisitos](#requisitos)
     - [Instalación y Ejecución](#instalación-y-ejecución)
     - [Funcionalidades del Panel](#funcionalidades-del-panel)
